@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="OM Study — тренажёр по операционному менеджменту и управлению процессам: теория, задания, пробный экзамен, аналитика.">
+  <title>OM Study — тренажёр по операционному менеджменту</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b5fd9'/%3E%3Ctext x='16' y='22' font-size='15' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'%3EOM%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    // применяем сохранённую тему до отрисовки, чтобы не было мерцания
+    (function () {
+      try {
+        var s = JSON.parse(localStorage.getItem('omstudy.v1.settings') || '{}');
+        var t = s.theme || 'auto';
+        var dark = t === 'dark' || (t === 'auto' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+      } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
+    })();
+  </script>
+</head>
+<body>
+  <div class="boot" id="boot">Загрузка…</div>
+  <noscript><p style="padding:24px">Для работы тренажёра необходим JavaScript.</p></noscript>
+  <script src="js/util.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/grading.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/analytics.js"></script>
+  <script src="js/adaptive.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/interactive.js"></script>
+  <script src="js/qui.js"></script>
+  <script src="js/training.js"></script>
+  <script src="js/exam.js"></script>
+  <script src="js/theory.js"></script>
+  <script src="js/flashcards.js"></script>
+  <script src="js/notes.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/bank.js"></script>
+  <script src="js/stats.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/preexam.js"></script>
+  <script src="js/practice.js"></script>
+  <script src="js/settings.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

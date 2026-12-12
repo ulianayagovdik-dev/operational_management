@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "lectures": [
+    {
+      "id": "L1",
+      "title": "Лекция 1. Процесс. Операционная система",
+      "file": "01_Процесс_Операционная_система.pdf",
+      "topics": [
+        {"id": "t1-process", "title": "Процесс и операция", "subtopics": [
+          {"id": "t1-process.def", "title": "Определение процесса: вход, преобразование, выход"},
+          {"id": "t1-process.ops", "title": "Операции, ресурсы и характеристики процесса"},
+          {"id": "t1-process.prodserv", "title": "Производственные и сервисные процессы"}
+        ]},
+        {"id": "t1-opsys", "title": "Операционная система и операционный менеджмент", "subtopics": [
+          {"id": "t1-opsys.def", "title": "Операционная (производственная) система"},
+          {"id": "t1-opsys.strategy", "title": "Связь процессов, операционного менеджмента и стратегии"}
+        ]},
+        {"id": "t1-effic", "title": "Операционная эффективность", "subtopics": [
+          {"id": "t1-effic.def", "title": "Операционная эффективность: зачем и кому нужна"},
+          {"id": "t1-effic.cases", "title": "Кейсы российских компаний (Технониколь, ГАЗ, авиакомпания)"},
+          {"id": "t1-effic.course", "title": "Организация курса и система оценивания"}
+        ]}
+      ]
+    },
+    {
+      "id": "L2",
+      "title": "Лекция 2. Метод А3. Проблема",
+      "file": "02 Метод А3 Проблема.pdf",
+      "topics": [
+        {"id": "t2-problem", "title": "Проблема, симптом, решение", "subtopics": [
+          {"id": "t2-problem.def", "title": "Что такое проблема"},
+          {"id": "t2-problem.symptom", "title": "Симптом, проблема и решение: типовые ошибки"},
+          {"id": "t2-problem.approach", "title": "Борьба с последствиями и с причинами"}
+        ]},
+        {"id": "t2-a3", "title": "Метод А3", "subtopics": [
+          {"id": "t2-a3.steps", "title": "Восемь шагов А3"},
+          {"id": "t2-a3.card", "title": "Карточка (паспорт) проекта"},
+          {"id": "t2-a3.pdca", "title": "А3 и цикл PDCA"},
+          {"id": "t2-a3.when", "title": "Когда выбирать метод А3"}
+        ]},
+        {"id": "t2-formulation", "title": "Описание проблемы и постановка цели", "subtopics": [
+          {"id": "t2-formulation.rules", "title": "Правила формулирования проблемы, 4W2H"},
+          {"id": "t2-formulation.smart", "title": "SMART-цели"},
+          {"id": "t2-formulation.kpi", "title": "KPI, SQDCEP и измерение результата"}
+        ]},
+        {"id": "t2-diagnosis", "title": "Диагностика процесса и анализ причин в А3", "subtopics": [
+          {"id": "t2-diagnosis.data", "title": "Сбор данных и инструменты диагностики"},
+          {"id": "t2-diagnosis.causes", "title": "Анализ и выявление причин (5 почему, Исикава)"}
+        ]},
+        {"id": "t2-countermeasures", "title": "Контрмеры, план и пилот", "subtopics": [
+          {"id": "t2-countermeasures.ideas", "title": "Поиск идей и техники креативности"},
+          {"id": "t2-countermeasures.priority", "title": "Матрица приоритизации"},
+          {"id": "t2-countermeasures.plan", "title": "План действий, диаграмма Ганта, пилот, масштабирование"}
+        ]}
+      ]
+    },
+    {
+      "id": "L3",
+      "title": "Лекция 3. Параметры процесса. Виды потерь",
+      "file": "03_Параметры_процесса_Виды_потерь.pdf",
+      "topics": [
+        {"id": "t3-params", "title": "Параметры процесса", "subtopics": [
+          {"id": "t3-params.flow", "title": "Поток создания ценности и время протекания"},
+          {"id": "t3-params.takt", "title": "Время такта и время цикла"},
+          {"id": "t3-params.capacity", "title": "Мощность и узкое место"},
+          {"id": "t3-params.classification", "title": "Классификация процессов"}
+        ]},
+        {"id": "t3-value", "title": "Ценность и виды работ", "subtopics": [
+          {"id": "t3-value.value", "title": "Ценность с точки зрения клиента"},
+          {"id": "t3-value.vasva", "title": "VA, SVA, NVA"}
+        ]},
+        {"id": "t3-waste", "title": "Потери", "subtopics": [
+          {"id": "t3-waste.eight", "title": "Восемь видов потерь"},
+          {"id": "t3-waste.mmm", "title": "Муда, мура, мури"}
+        ]},
+        {"id": "t3-vsm", "title": "Картирование: КПСЦ / VSM", "subtopics": [
+          {"id": "t3-vsm.steps", "title": "Этапы построения карты"},
+          {"id": "t3-vsm.metrics", "title": "Метрики КПСЦ и расчёт эффективности"},
+          {"id": "t3-vsm.use", "title": "Уровень детализации и применение КПСЦ"}
+        ]}
+      ]
+    },
+    {
+      "id": "L4",
+      "title": "Лекция 4. Эволюция производственных систем. Производственная система Тойоты",
+      "file": "04 Эволюция ПС. ПС Тойоты.pdf",
+      "topics": [
+        {"id": "t4-history", "title": "Эволюция производственных систем", "subtopics": [
+          {"id": "t4-history.craft", "title": "Ремесленное производство"},
+          {"id": "t4-history.ford", "title": "Система Форда и массовое производство"},
+          {"id": "t4-history.gastev", "title": "Тейлор, Гастев, ЦИТ и СССР"},
+          {"id": "t4-history.toyota", "title": "Предпосылки и решение Тойоты"},
+          {"id": "t4-history.standard", "title": "Роль стандартизации у Форда, Гастева, Тойоты"}
+        ]},
+        {"id": "t4-lean", "title": "Бережливое производство: принципы", "subtopics": [
+          {"id": "t4-lean.def", "title": "Lean production, lean management, lean thinking"},
+          {"id": "t4-lean.principles", "title": "Пять принципов бережливого мышления"},
+          {"id": "t4-lean.tps", "title": "Принципы Производственной системы Тойоты (14 принципов, TPS)"}
+        ]},
+        {"id": "t4-tools", "title": "Инструменты Lean", "subtopics": [
+          {"id": "t4-tools.5s", "title": "5S / 5С"},
+          {"id": "t4-tools.sop", "title": "СОП и визуальный менеджмент"},
+          {"id": "t4-tools.pull", "title": "Вытягивание, канбан, JIT"},
+          {"id": "t4-tools.heijunka", "title": "Выравнивание (хейдзунка)"},
+          {"id": "t4-tools.jidoka", "title": "Дзидока, Poka-Yoke, андон"},
+          {"id": "t4-tools.match", "title": "Подбор инструмента под проблему"}
+        ]}
+      ]
+    },
+    {
+      "id": "L5",
+      "title": "Лекция 5. Производственная (операционная) стратегия",
+      "file": "05_Производственная_стратегия.pdf",
+      "topics": [
+        {"id": "t5-strategy", "title": "Операционная стратегия", "subtopics": [
+          {"id": "t5-strategy.def", "title": "Операционная стратегия и операционный менеджмент"},
+          {"id": "t5-strategy.4v", "title": "4V-анализ"},
+          {"id": "t5-strategy.tradeoff", "title": "Компромиссы Скиннера и кумулятивные способности"},
+          {"id": "t5-strategy.corporate", "title": "Связь корпоративной и операционной стратегий, зрелость системы"}
+        ]},
+        {"id": "t5-complexity", "title": "Операционная сложность", "subtopics": [
+          {"id": "t5-complexity.sources", "title": "Источники сложности"},
+          {"id": "t5-complexity.manage", "title": "Как справляться со сложностью"}
+        ]},
+        {"id": "t5-codp", "title": "Стратегии производства и CODP", "subtopics": [
+          {"id": "t5-codp.codp", "title": "Точка разделения заказа клиента (CODP)"},
+          {"id": "t5-codp.types", "title": "MTS, ATO, MTO, ETO"},
+          {"id": "t5-codp.prodtypes", "title": "Типы производств: единичное, серийное, массовое"}
+        ]}
+      ]
+    },
+    {
+      "id": "L6",
+      "title": "Лекция 6. Управление качеством",
+      "file": "06_Управление_качеством.pdf",
+      "topics": [
+        {"id": "t6-quality", "title": "Качество и клиентский опыт", "subtopics": [
+          {"id": "t6-quality.def", "title": "Определение качества, 8 измерений Гарвина"},
+          {"id": "t6-quality.cx", "title": "Клиентский опыт и клиентские метрики"},
+          {"id": "t6-quality.cost", "title": "Стоимость качества, PONC, последствия брака"},
+          {"id": "t6-quality.tqm", "title": "Всеобщее управление качеством (TQM)"}
+        ]},
+        {"id": "t6-methods", "title": "Методологии управления качеством", "subtopics": [
+          {"id": "t6-methods.pdca", "title": "История качества и цикл PDCA"},
+          {"id": "t6-methods.sixsigma", "title": "Шесть сигм, DMAIC, Lean Six Sigma"},
+          {"id": "t6-methods.standards", "title": "Международные стандарты (ISO 9000)"}
+        ]},
+        {"id": "t6-tools", "title": "Семь инструментов качества", "subtopics": [
+          {"id": "t6-tools.overview", "title": "Обзор семи инструментов и блок-схемы"},
+          {"id": "t6-tools.checklist", "title": "Контрольные листки и гистограммы"},
+          {"id": "t6-tools.pareto", "title": "Диаграмма Парето"},
+          {"id": "t6-tools.ishikawa", "title": "Диаграмма Исикавы"},
+          {"id": "t6-tools.control", "title": "Контрольные карты Шухарта"}
+        ]},
+        {"id": "t6-variation", "title": "Вариабельность и описательная статистика", "subtopics": [
+          {"id": "t6-variation.causes", "title": "Обычные и особые причины вариабельности"},
+          {"id": "t6-variation.stats", "title": "Среднее, медиана, мода, дисперсия, стандартное отклонение"}
+        ]}
+      ]
+    },
+    {
+      "id": "SEM3",
+      "title": "Семинар 3. Анализ коренных причин",
+      "file": "Семинар 3 Анализ коренных причин.pdf",
+      "topics": [
+        {"id": "t7-rca", "title": "Анализ коренных причин", "subtopics": [
+          {"id": "t7-rca.5why", "title": "Метод «5 почему»"},
+          {"id": "t7-rca.ishikawa", "title": "Диаграмма Исикавы: 4M и другие классификации"},
+          {"id": "t7-rca.practice", "title": "Практика поиска коренных причин"}
+        ]}
+      ]
+    },
+    {
+      "id": "RES",
+      "title": "Исследование по производительности труда",
+      "file": "Исследование по ПТ.pdf",
+      "topics": [
+        {"id": "t8-productivity", "title": "Производительность труда", "subtopics": [
+          {"id": "t8-productivity.def", "title": "Определение и измерение производительности (выработка)"},
+          {"id": "t8-productivity.industries", "title": "Отраслевые различия"},
+          {"id": "t8-productivity.practices", "title": "Практики повышения производительности"}
+        ]}
+      ]
+    },
+    {
+      "id": "A3M",
+      "title": "Методические указания и памятка группового проекта А3",
+      "file": "Памятка групповой проект А3.pdf",
+      "topics": [
+        {"id": "t9-a3project", "title": "Групповой проект А3", "subtopics": [
+          {"id": "t9-a3project.steps", "title": "Необходимые шаги проекта"},
+          {"id": "t9-a3project.memo", "title": "Краткая памятка и инструменты по шагам А3"}
+        ]}
+      ]
+    }
+  ]
+}
